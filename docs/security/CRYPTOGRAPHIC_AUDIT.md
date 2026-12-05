@@ -16,8 +16,8 @@
 | Evaluation Layer | Coverage / Status | Audit Confidence Assessment |
 |---|---|---|
 | **First-Party Code (`src/`, `scripts/`)** | **100% Audited** (2 Crypto Primitive(s) Inventoried across Configuration (3), TypeScript (3)) | 🟢 **HIGH** (Direct AST & SAST verified) |
-| **Third-Party Supply Chain** | **43.7%** (90 of 206 dependencies cataloged) | 🔴 LOW (Known profiles assimilated) |
-| **Overall Audit Confidence Score** | **44.0%** | 🔴 LOW (116 unassimilated supply chain dependencies) |
+| **Third-Party Supply Chain** | **43.5%** (90 of 207 dependencies cataloged) | 🔴 LOW (Known profiles assimilated) |
+| **Overall Audit Confidence Score** | **43.8%** | 🔴 LOW (117 unassimilated supply chain dependencies) |
 
 | **System OS Inventory** | **Pending Update** | 🟡 **Warning** (Local OS crypto components not yet inventoried) |
 
@@ -63,7 +63,7 @@
 | `@img/sharp-libvips-linux-arm` | 1.3.4 | `pkg:npm/%40img/sharp-libvips-linux-arm@1.3.4` | 🟡 Unassimilated (No upstream CBOM) |
 | `@img/sharp-libvips-linux-arm64` | 1.3.4 | `pkg:npm/%40img/sharp-libvips-linux-arm64@1.3.4` | 🟡 Unassimilated (No upstream CBOM) |
 | `@img/sharp-libvips-linux-ppc64` | 1.3.4 | `pkg:npm/%40img/sharp-libvips-linux-ppc64@1.3.4` | 🟡 Unassimilated (No upstream CBOM) |
-| *... and 101 more unassimilated dependencies* | | | |
+| *... and 102 more unassimilated dependencies* | | | |
 
 ### ⚛️ Post-Quantum Cryptography (PQC) Modernization Roadmap
 
