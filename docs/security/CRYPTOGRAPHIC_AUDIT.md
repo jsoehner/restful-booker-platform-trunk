@@ -16,8 +16,8 @@
 | Evaluation Layer | Coverage / Status | Audit Confidence Assessment |
 |---|---|---|
 | **First-Party Code (`src/`, `scripts/`)** | **100% Audited** (2 Crypto Primitive(s) Inventoried across Configuration (3), TypeScript (3)) | 🟢 **HIGH** (Direct AST & SAST verified) |
-| **Third-Party Supply Chain** | **44.2%** (92 of 208 dependencies cataloged) | 🔴 LOW (Known profiles assimilated) |
-| **Overall Audit Confidence Score** | **44.5%** | 🔴 LOW (116 unassimilated supply chain dependencies) |
+| **Third-Party Supply Chain** | **44.0%** (92 of 209 dependencies cataloged) | 🔴 LOW (Known profiles assimilated) |
+| **Overall Audit Confidence Score** | **44.3%** | 🔴 LOW (117 unassimilated supply chain dependencies) |
 
 | **System OS Inventory** | **Pending Update** | 🟡 **Warning** (Local OS crypto components not yet inventoried) |
 
@@ -29,7 +29,7 @@
 
 | Component / Algorithm | Type / Primitive | Key Length / Curve | Recommended Target | Provenance / Context |
 |---|---|---|---|---|
-| **`RSA-2048`**<br><sub>RSA-2048</sub> | algorithm / signature | 2048 | **ML-KEM-768 / Kyber (FIPS 203)** | First-Party Code (SAST/AST)<br>`assets/package-lock.json:4776`<br><sub><code>"@peculiar/asn1-rsa": "^2.11.1",</code></sub><br><br>`assets/package-lock.json:4821`<br><sub><code>"node_modules/@peculiar/asn1-rsa": {</code></sub><br><br>`assets/package-lock.json:4905`<br><sub><code>"@peculiar/asn1-rsa": "^2.6.0",</code></sub> |
+| **`RSA-2048`**<br><sub>RSA-2048</sub> | algorithm / signature | 2048 | **ML-KEM-768 / Kyber (FIPS 203)** | First-Party Code (SAST/AST)<br>`assets/package-lock.json:4705`<br><sub><code>"@peculiar/asn1-rsa": "^2.11.1",</code></sub><br><br>`assets/package-lock.json:4750`<br><sub><code>"node_modules/@peculiar/asn1-rsa": {</code></sub><br><br>`assets/package-lock.json:4834`<br><sub><code>"@peculiar/asn1-rsa": "^2.6.0",</code></sub> |
 | **`spring-web (Spring WebClient / RestTemplate HTTPS)`**<br><sub>HTTPS / TLS 1.3</sub> | protocol / protocol | ECDH-X25519 / RSA-2048 | **Ensure target endpoints and JVM client support hybrid post-quantum key encapsulation (ML-KEM-768)** | Assimilated Upstream CBOM: Spring Framework HTTP Client Security Specification<br>`Dependency: spring-web@4.3.13.RELEASE` |
 | **`tomcat-embed-core (Tomcat TLS Transport Engine)`**<br><sub>TLS 1.2 / TLS 1.3</sub> | protocol / protocol | RSA-2048 / ECDSA-P256 | **Upgrade to Post-Quantum hybrid key exchange (X25519+ML-KEM-768) via OpenSSL 3.5+ or Java 25 JSSE provider** | Assimilated Upstream CBOM: Apache Tomcat Security Advisory & JSSE Specification<br>`Dependency: tomcat-embed-core@8.5.23` |
 
@@ -63,7 +63,7 @@
 | `@img/sharp-libvips-linux-arm` | 1.3.4 | `pkg:npm/%40img/sharp-libvips-linux-arm@1.3.4` | 🟡 Unassimilated (No upstream CBOM) |
 | `@img/sharp-libvips-linux-arm64` | 1.3.4 | `pkg:npm/%40img/sharp-libvips-linux-arm64@1.3.4` | 🟡 Unassimilated (No upstream CBOM) |
 | `@img/sharp-libvips-linux-ppc64` | 1.3.4 | `pkg:npm/%40img/sharp-libvips-linux-ppc64@1.3.4` | 🟡 Unassimilated (No upstream CBOM) |
-| *... and 101 more unassimilated dependencies* | | | |
+| *... and 102 more unassimilated dependencies* | | | |
 
 ### ⚛️ Post-Quantum Cryptography (PQC) Modernization Roadmap
 
